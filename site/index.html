@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Práctica de GitHub Pages y GitHub Actions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Mi primer sitio en GitHub Pages</h1>
+    <p>Esta página es una práctica del curso <strong>Introducción a Git y GitHub</strong>. Se publica sola cada vez que se hace un push a la rama <code>main</code>, gracias a un workflow de GitHub Actions.</p>
+
+    <h2>Cómo llega hasta acá</h2>
+    <ol>
+      <li>Se hace un <code>git push</code> a <code>main</code>.</li>
+      <li>GitHub Actions ejecuta el workflow <code>.github/workflows/pages.yml</code>.</li>
+      <li>El job <code>build</code> verifica y empaqueta la carpeta <code>site/</code>.</li>
+      <li>El job <code>deploy</code> publica el resultado en GitHub Pages.</li>
+    </ol>
+
+    <h2>Qué se practicó</h2>
+    <ul>
+      <li>Estructura de un workflow: <code>name</code>, <code>on</code>, <code>jobs</code>, <code>runs-on</code> y <code>steps</code>.</li>
+      <li>Permisos mínimos para publicar en Pages.</li>
+      <li>Despliegue automático y verificación de la URL.</li>
+    </ul>
+
+    <footer>Repositorio de práctica, sin datos personales.</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+body { font-family: system-ui, Arial, sans-serif; background: #f4f6fb; color: #1d2433; margin: 0; }
+main { max-width: 680px; margin: 0 auto; padding: 2rem 1.25rem; line-height: 1.6; }
+h1 { color: #1f4fd8; }
+h2 { margin-top: 2rem; }
+code { background: #e3e8f5; padding: 0.1rem 0.35rem; border-radius: 4px; }
+footer { margin-top: 2.5rem; font-size: 0.9rem; color: #5b6477; }
